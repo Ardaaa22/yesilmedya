@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YEŞİLMEDYA | Küresel Savaşlar, Ekonomi, Ortadoğu, Avrupa ve Türkiye</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Kırmızı Son Dakika Şeridi -->
+    <div class="breaking-banner">
+        <div class="container breaking-wrap">
+            <span class="badge-flash">SON DAKİKA</span>
+            <div class="ticker-text">
+                <span>TÜRKİYE ALTIN REKORU:</span> 83 ton net satışla 2026'da dünyada en çok altın satan ülke Türkiye • 
+                <span>SAVUNMA:</span> Yerli İHA ve SİHA sistemleri küresel pazarlarda öne çıkıyor • 
+                <span>ORTADOĞU & KÖRFEZ:</span> İsrail ve Bahreyn hattında güvenlik alarmı • 
+                <span>AVRUPA & ASYA:</span> AB savunma zirvesi ve Pakistan sınır hattındaki gelişmeler
+            </div>
+        </div>
+    </div>
+
+    <!-- Döviz, Altın ve Euro Şeridi -->
+    <div class="fx-bar">
+        <div class="container fx-wrap">
+            <span class="fx-label">PİYASA VERİLERİ</span>
+            <div class="fx-items">
+                <div class="fx-item">
+                    <span>DOLAR (USD/TRY):</span>
+                    <strong id="usdRate">₺51,20</strong>
+                    <span class="fx-dot">●</span>
+                </div>
+                <div class="fx-item">
+                    <span>EURO (EUR/TRY):</span>
+                    <strong id="eurRate">₺55,27</strong>
+                    <span class="fx-dot">●</span>
+                </div>
+                <div class="fx-item">
+                    <span>GRAM ALTIN:</span>
+                    <strong id="goldRate">₺6.125</strong>
+                    <span class="fx-dot">●</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigasyon -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo"><span class="green-word">YEŞİL</span>MEDYA</a>
+            <nav class="nav-links" id="categoryFilter">
+                <button class="filter-btn active" data-category="all">TÜMÜ</button>
+                <button class="filter-btn" data-category="savunma">TÜRKİYE & SİHA</button>
+                <button class="filter-btn" data-category="ekonomi">EKONOMİ & ALTIN</button>
+                <button class="filter-btn" data-category="ortadogu">İSRAİL & BAHREYN</button>
+                <button class="filter-btn" data-category="avrupa">AVRUPA & PAKİSTAN</button>
+            </nav>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Haber, ülke veya konu ara...">
+            </div>
+        </div>
+    </header>
+
+    <main class="container main-layout">
+        <!-- Manşet -->
+        <section class="hero-section">
+            <article class="hero-card" onclick="openModal('KÜRESEL SAVAŞLAR, EKONOMİK DALGALANMALAR VE TÜRKİYE'NİN STRATEJİK HAMLELERİ', 'Dünya genelinde siyasi gerilimler, ticaret savaşları ve bölgesel çatışmalar sürerken; İsrail ve Bahreyn hattındaki güvenlik riskleri, Avrupa Birliği'nin savunma ve enerji gündemi ile Pakistan sınır hattındaki gelişmeler yakından izleniyor. Türkiye cephesinde ise yerli ve milli İHA/SİHA platformları savunma sanayiinde öne çıkarken, Dünya Altın Konseyi 2026 raporuna göre Türkiye 83 tonluk net altın satışıyla küresel sıralamada en çok altın satan ülke olarak yer alıyor.')">
+                <div class="hero-overlay">
+                    <div class="hero-tags">
+                        <span class="tag-green">YEŞİL-BEYAZ ÖZEL</span>
+                        <span class="tag-white">DÜNYA & TÜRKİYE</span>
+                        <span class="tag-white-outline">GÜNCEL</span>
+                    </div>
+                    <h1>KÜRESEL SAVAŞLAR, EKONOMİK KRİZLER VE TÜRKİYE'NİN STRATEJİK GÜNDEMİ</h1>
+                    <p>Türkiye'nin altın rezerv hamleleri ve İHA/SİHA başarılarından İsrail, Bahreyn, Avrupa ve Pakistan gelişmelerine kadar geniş kapsamlı haber ve analiz dosyası.</p>
+                    <span class="meta">GÜNCEL GÜNDEM DOSYASI • YEŞİLMEDYA EDİTÖR MASASI</span>
+                </div>
+            </article>
+        </section>
+
+        <!-- Ülke Dosyaları Şeridi -->
+        <section class="country-strip">
+            <div class="country-card">
+                <div class="country-header">
+                    <h4>TÜRKİYE</h4>
+                </div>
+                <p>83 ton net altın satışıyla küresel rezerv gündeminde öne çıkıyor; Bayraktar TB3, Akıncı ve Kızılelma ile SİHA alanında dikkat çekiyor.</p>
+            </div>
+            <div class="country-card">
+                <div class="country-header">
+                    <h4>İSRAİL & BAHREYN</h4>
+                </div>
+                <p>Ortadoğu'daki çatışmalar ve Körfez deniz hatlarındaki güvenlik riskleri Bahreyn ve İsrail hattında alarm seviyesini artırıyor.</p>
+            </div>
+            <div class="country-card">
+                <div class="country-header">
+                    <h4>AVRUPA</h4>
+                </div>
+                <p>Enerji maliyetleri, sanayi yavaşlaması ve savunma bütçesi tartışmaları Avrupa başkentlerinin ana gündeminde yer alıyor.</p>
+            </div>
+            <div class="country-card">
+                <div class="country-header">
+                    <h4>PAKİSTAN</h4>
+                </div>
+                <p>Sınır hattındaki güvenlik operasyonları, ekonomik denge arayışları ve bölgesel ticaret koridorları yakından takip ediliyor.</p>
+            </div>
+        </section>
+
+        <div class="content-grid">
+            <div class="left-column">
+                <!-- Haber Kartları -->
+                <section class="news-section">
+                    <div class="section-header">
+                        <h2>GÜNDEMDEKİ SİYASİ, EKONOMİK VE SAVUNMA HABERLERİ</h2>
+                    </div>
+                    <div class="news-grid" id="newsGrid"></div>
+                </section>
+
+                <!-- Uzun Analiz Bölümü -->
+                <section class="deep-analysis-section">
+                    <div class="section-header">
+                        <h2>GENİŞ ANALİZ: ÜLKELERİN SON HAMLELERİ VE KÜRESEL ETKİLERİ</h2>
+                    </div>
+                    <div class="analysis-list">
+                        <div class="analysis-item">
+                            <h3>TÜRKİYE: ALTIN REZERV YÖNETİMİ VE İHA/SİHA TEKNOLOJİSİ</h3>
+                            <p>Dünya Altın Konseyi 2026 raporunda 83 tonluk net satışla en çok altın satan ülke olarak öne çıkan Türkiye, rezerv politikalarını esnek yönetirken savunma sanayiinde de insansız hava araçlarıyla küresel ölçekte söz sahibi olmayı sürdürüyor. Bayraktar TB2, Akıncı, TB3 ve Kızılelma gibi platformlar hem savunma kapasitesini hem de ihracat potansiyelini büyütüyor.</p>
+                        </div>
+                        <div class="analysis-item">
+                            <h3>İSRAİL VE BAHREYN HATTI: KÖRFEZ GÜVENLİĞİ VE TİCARET YOLLARI</h3>
+                            <p>Bölgesel çatışmaların ve deniz taşımacılığına yönelik tehditlerin artması, Basra Körfezi ve çevresindeki ülkelerde güvenlik önlemlerini sıkılaştırıyor. Bahreyn'deki deniz ve hava savunma koordinasyonu ile İsrail cephesindeki çok boyutlu gerilimler küresel enerji ve lojistik hatlarını doğrudan etkiliyor.</p>
+                        </div>
+                        <div class="analysis-item">
+                            <h3>AVRUPA VE PAKİSTAN: EKONOMİK BASKILAR VE STRATEJİK DENGE</h3>
+                            <p>Avrupa'da enerji ve savunma harcamalarının bütçeler üzerindeki baskısı artarken, Pakistan bir yandan sınır güvenliği operasyonlarını sürdürüyor diğer yandan ekonomik istikrar ve bölgesel bağlantı projeleri için diplomatik temaslarını yoğunlaştırıyor.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Sağ Sidebar -->
+            <aside class="sidebar">
+                <div class="widget">
+                    <h3>TÜRKİYE İHA & SİHA ÖNE ÇIKANLAR</h3>
+                    <div class="sidebar-siha-banner">
+                        <img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=600&q=80" alt="Türkiye İHA ve SİHA Sistemi">
+                    </div>
+                    <ul class="defense-list">
+                        <li><strong>Bayraktar TB2 & Akıncı:</strong> Keşif, gözetleme ve taarruz görevlerinde yaygın ihracat.</li>
+                        <li><strong>Bayraktar TB3:</strong> Kısa pistli gemilerden kalkış ve iniş kabiliyeti.</li>
+                        <li><strong>Kızılelma & ANKA-3:</strong> Yeni nesil insansız hava muharebe platformları.</li>
+                        <li><strong>Yerli Savunma Ekosistemi:</strong> Artan yerlilik oranı ve uluslararası iş birlikleri.</li>
+                    </ul>
+                </div>
+
+                <div class="widget">
+                    <h3>2026 ALTIN REZERV GÖRÜNÜMÜ</h3>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>ÜLKE / KURUM</th>
+                                <th>DURUM</th>
+                                <th>MİKTAR</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Türkiye</strong></td>
+                                <td><span class="badge-green-solid">Net Satış</span></td>
+                                <td><strong>83 Ton (1.)</strong></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Rusya</strong></td>
+                                <td><span class="badge-green-solid">Net Satış</span></td>
+                                <td>72 Ton</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Polonya</strong></td>
+                                <td><span class="badge-green-soft">Net Alım</span></td>
+                                <td>140 Ton</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Çin</strong></td>
+                                <td><span class="badge-green-soft">Net Alım</span></td>
+                                <td>129 Ton</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Haber Detay Modalı -->
+    <div class="modal" id="newsModal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalBody"></p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-brand">&copy; 2026 <span class="green-word-footer">YEŞİL</span>MEDYA • YEŞİL-BEYAZ HABER VE ANALİZ PORTALI</p>
+            <p class="disclaimer">Bu site ödev için tasarlanmıştır; içeriklerin ve piyasa verilerinin doğruluğu net değildir, bilgilendirme ve tasarım amaçlı örnek veriler içermektedir.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
